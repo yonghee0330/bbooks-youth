@@ -120,6 +120,36 @@
       "memo": "images/receipts/m12.webp",
       "alt": "『우리 사이엔 오해가 있다』을 들고 있는 청소년",
       "code": "#12"
+    },
+    {
+      "date": "2026-11-28",
+      "nick": "빈",
+      "book": "급류",
+      "author": "정대건",
+      "photo": "images/receipts/p13.webp",
+      "memo": "images/receipts/m13.webp",
+      "alt": "『급류』를 들고 있는 청소년",
+      "code": "#13"
+    },
+    {
+      "date": "2026-11-28",
+      "nick": "유애나",
+      "book": "영원의 겨울",
+      "author": "연화지",
+      "photo": "images/receipts/p14.webp",
+      "memo": "images/receipts/m14.webp",
+      "alt": "『영원의 겨울』을 들고 있는 청소년",
+      "code": "#14"
+    },
+    {
+      "date": "2026-11-28",
+      "nick": "예슬",
+      "book": "원미동 사람들",
+      "author": "양귀자",
+      "photo": "images/receipts/p15.webp",
+      "memo": "images/receipts/m15.webp",
+      "alt": "『원미동 사람들』을 들고 있는 청소년",
+      "code": "#15"
     }
   ]
 }
