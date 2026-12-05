@@ -150,6 +150,26 @@
       "memo": "images/receipts/m15.webp",
       "alt": "『원미동 사람들』을 들고 있는 청소년",
       "code": "#15"
+    },
+    {
+      "date": "2026-12-05",
+      "nick": "피키",
+      "book": "시간의 감촉",
+      "author": "은희경",
+      "photo": "images/receipts/p16.webp",
+      "memo": "images/receipts/m16.webp",
+      "alt": "『시간의 감촉』을 들고 있는 청소년",
+      "code": "#16"
+    },
+    {
+      "date": "2026-12-05",
+      "nick": "그냥 사람",
+      "book": "괜찮다고 말해 주고 싶어서",
+      "author": "여우별",
+      "photo": "images/receipts/p17.webp",
+      "memo": "images/receipts/m17.webp",
+      "alt": "『괜찮다고 말해 주고 싶어서』를 들고 있는 청소년",
+      "code": "#17"
     }
   ]
 }
