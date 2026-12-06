@@ -170,6 +170,16 @@
       "memo": "images/receipts/m17.webp",
       "alt": "『괜찮다고 말해 주고 싶어서』를 들고 있는 청소년",
       "code": "#17"
+    },
+    {
+      "date": "2026-12-06",
+      "nick": "사람",
+      "book": "너의 이름은.",
+      "author": "신카이 마코토",
+      "photo": "images/receipts/p18.webp",
+      "memo": "images/receipts/m18.webp",
+      "alt": "『너의 이름은.』을 들고 있는 청소년",
+      "code": "#18"
     }
   ]
 }
