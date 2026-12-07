@@ -180,6 +180,36 @@
       "memo": "images/receipts/m18.webp",
       "alt": "『너의 이름은.』을 들고 있는 청소년",
       "code": "#18"
+    },
+    {
+      "date": "2026-12-07",
+      "nick": "지우짱",
+      "book": "우리 동네에 혹등고래가 산다",
+      "author": "이혜령",
+      "photo": "images/receipts/p19.webp",
+      "memo": "images/receipts/m19.webp",
+      "alt": "『우리 동네에 혹등고래가 산다』를 들고 있는 청소년",
+      "code": "#19"
+    },
+    {
+      "date": "2026-12-07",
+      "nick": "김*우",
+      "book": "폰더 씨의 위대한 하루",
+      "author": "앤디 앤드루스",
+      "photo": "images/receipts/p20.webp",
+      "memo": "images/receipts/m20.webp",
+      "alt": "『폰더 씨의 위대한 하루』를 들고 있는 청소년",
+      "code": "#20"
+    },
+    {
+      "date": "2026-12-07",
+      "nick": "묵은지광어초밥",
+      "book": "녹색 절벽의 신자들",
+      "author": "조예은",
+      "photo": "images/receipts/p21.webp",
+      "memo": "images/receipts/m21.webp",
+      "alt": "『녹색 절벽의 신자들』을 들고 있는 청소년",
+      "code": "#21"
     }
   ]
 }
