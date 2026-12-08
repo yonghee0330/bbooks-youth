@@ -210,6 +210,16 @@
       "memo": "images/receipts/m21.webp",
       "alt": "『녹색 절벽의 신자들』을 들고 있는 청소년",
       "code": "#21"
+    },
+    {
+      "date": "2026-12-08",
+      "nick": "구운감자",
+      "book": "악마의 계약서는 만기되지 않는다",
+      "author": "리라하",
+      "photo": "images/receipts/p22.webp",
+      "memo": "images/receipts/m22.webp",
+      "alt": "『악마의 계약서는 만기되지 않는다』를 들고 있는 청소년",
+      "code": "#22"
     }
   ]
 }
