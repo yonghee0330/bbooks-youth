@@ -220,6 +220,16 @@
       "memo": "images/receipts/m22.webp",
       "alt": "『악마의 계약서는 만기되지 않는다』를 들고 있는 청소년",
       "code": "#22"
+    },
+    {
+      "date": "2026-12-09",
+      "nick": "지현",
+      "book": "나의 돈키호테를 찾아서",
+      "author": "김호연",
+      "photo": "images/receipts/p23.webp",
+      "memo": "images/receipts/m23.webp",
+      "alt": "『나의 돈키호테를 찾아서』를 들고 있는 청소년",
+      "code": "#23"
     }
   ]
 }
