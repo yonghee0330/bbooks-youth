@@ -230,6 +230,26 @@
       "memo": "images/receipts/m23.webp",
       "alt": "『나의 돈키호테를 찾아서』를 들고 있는 청소년",
       "code": "#23"
+    },
+    {
+      "date": "2026-12-15",
+      "nick": "장율",
+      "book": "킬러의 영업술",
+      "author": "노미야 유",
+      "photo": "images/receipts/p24.webp",
+      "memo": "images/receipts/m24.webp",
+      "alt": "『킬러의 영업술』을 들고 있는 청소년",
+      "code": "#24"
+    },
+    {
+      "date": "2026-12-15",
+      "nick": "심*재",
+      "book": "사랑의 저편",
+      "author": "이연주",
+      "photo": "images/receipts/p25.webp",
+      "memo": "images/receipts/m25.webp",
+      "alt": "『사랑의 저편』을 들고 있는 청소년",
+      "code": "#25"
     }
   ]
 }
