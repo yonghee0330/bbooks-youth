@@ -250,6 +250,16 @@
       "memo": "images/receipts/m25.webp",
       "alt": "『사랑의 저편』을 들고 있는 청소년",
       "code": "#25"
+    },
+    {
+      "date": "2026-12-22",
+      "nick": "크롱친구펭수",
+      "book": "원미동 사람들",
+      "author": "양귀자",
+      "photo": "images/receipts/p26.webp",
+      "memo": "images/receipts/m26.webp",
+      "alt": "『원미동 사람들』을 들고 있는 청소년",
+      "code": "#26"
     }
   ]
 }
