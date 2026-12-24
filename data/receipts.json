@@ -260,6 +260,16 @@
       "memo": "images/receipts/m26.webp",
       "alt": "『원미동 사람들』을 들고 있는 청소년",
       "code": "#26"
+    },
+    {
+      "date": "2026-12-24",
+      "nick": "김*원",
+      "book": "크게 그린 사람",
+      "author": "은유",
+      "photo": "images/receipts/p27.webp",
+      "memo": "images/receipts/m27.webp",
+      "alt": "『크게 그린 사람』을 들고 있는 청소년",
+      "code": "#27"
     }
   ]
 }
