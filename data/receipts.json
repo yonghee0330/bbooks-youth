@@ -270,6 +270,36 @@
       "memo": "images/receipts/m27.webp",
       "alt": "『크게 그린 사람』을 들고 있는 청소년",
       "code": "#27"
+    },
+    {
+      "date": "2026-12-26",
+      "nick": "윤아",
+      "book": "윤슬의 바다",
+      "author": "백은별",
+      "photo": "images/receipts/p28.webp",
+      "memo": "images/receipts/m28.webp",
+      "alt": "『윤슬의 바다』를 들고 있는 청소년",
+      "code": "#28"
+    },
+    {
+      "date": "2026-12-26",
+      "nick": "연서",
+      "book": "한국괴담록",
+      "author": "전혜진",
+      "photo": "images/receipts/p29.webp",
+      "memo": "images/receipts/m29.webp",
+      "alt": "『한국괴담록』을 들고 있는 청소년",
+      "code": "#29"
+    },
+    {
+      "date": "2026-12-26",
+      "nick": "이은",
+      "book": "빵충 사육 준수 사항",
+      "author": "김혜영",
+      "photo": "images/receipts/p30.webp",
+      "memo": "images/receipts/m30.webp",
+      "alt": "『빵충 사육 준수 사항』을 들고 있는 청소년",
+      "code": "#30"
     }
   ]
 }
